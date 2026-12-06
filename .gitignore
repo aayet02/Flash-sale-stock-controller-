@@ -4,3 +4,7 @@ __pycache__/
 .DS_Store
 .vscode/
 /main
+smart_campus_booking_app/
+hello.py
+main.c
+main.py
